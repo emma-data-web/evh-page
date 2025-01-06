@@ -1,10 +1,11 @@
-import React, { Component } from "react";
+import { Component } from "react";
+import CompanyLogo from '/logo.jpg'
 
 class Logo extends Component {
   render() {
     return (
-      <div className="logo">
-        <h3>LOGO</h3>
+      <div className="logo_container">
+        <img src={CompanyLogo} alt="Logo" className="company_logo"/>
       </div>
     );
   }

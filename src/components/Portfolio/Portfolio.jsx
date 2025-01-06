@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import  { Component } from "react";
 import Work from "./Work_box";
 import "./style.css";
 class Portfolio extends Component {
@@ -6,24 +6,38 @@ class Portfolio extends Component {
     super();
     this.works = [
       {
-        img: "https://miro.medium.com/max/1400/0*MYd28f8vpLiE34ij.jpeg",
-        title: "Modern UI/UX Dashboard Design",
+        img:
+          "/Emmanuel.jpeg",
+        title: "Nwankwo Emmanuel Ota",
         text:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Est ipsam asperiores"
+          "Managing Director"
       },
       {
         img:
-          "https://i.pinimg.com/originals/80/a1/17/80a1173fb50fe01bac507532338eb336.png",
-        title: "Food and Consumation Web App",
+          "/Sampson.jpg",
+        title: "Okolie Sampson",
         text:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Est ipsam asperiores"
+          "Director, Human Resources"
+      },
+      {
+        img: "/Hadassa.jpg",
+        title: "Haddassa",
+        text:
+          "Director, Marketing Department"
       },
       {
         img:
-          "https://i.pinimg.com/originals/56/ae/76/56ae76f7bc1b3e0edc962cea1af7035f.png",
-        title: "Future Social Media Web 3.0 d'App",
+          "/Ijeoma.jpg",
+        title: "Agu Ijeoma",
         text:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Est ipsam asperiores"
+          "Director, Public Affairs"
+      },
+      {
+        img:
+          "/Lawrence.jpg",
+        title: "Lawrence Success",
+        text:
+          "Director, International Relations"
       }
     ];
   }
@@ -39,8 +53,8 @@ class Portfolio extends Component {
             return (
               <>
                 <div className="portfolio__header">
-                  <h1>See Our Works Or Portfolio</h1>
-                  <button className="btn btn-primary">More About</button>
+                  <h1>Meet the Team</h1>
+                  <button className="btn btn-primary">Team Members</button>
                 </div>
                 <Work img={work.img} title={work.title} text={work.text} />
               </>

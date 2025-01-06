@@ -13,6 +13,7 @@
   --container-width-lg: 75%;
   --container-width-md: 80%;
   --container-width-sm: 90%;
+  width: 100%;
 }
 
 * {
@@ -92,9 +93,18 @@ footer {
 ul {
   list-style: none;
 }
-m justification and spacing */
+
 #testimony p {
   text-align: justify !important;
   letter-spacing: 0.05em;
   line-height: 1.8;
+}
+
+.company_logo{
+  width: 50px;
+  object-fit: contain;
+}
+
+.news__container {
+  text-align: justify;
 }

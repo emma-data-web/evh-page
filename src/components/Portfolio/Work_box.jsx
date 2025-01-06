@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import  { Component } from "react";
 import "./style__work.css";
 class Work extends Component {
   constructor(props) {

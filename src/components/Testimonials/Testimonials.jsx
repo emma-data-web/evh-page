@@ -1,7 +1,6 @@
-import React, { Component } from "react";
-import Testimony from "./Testimony";
+import { Component } from "react";
+// import Testimony from "./Testimony";
 import "./style.css";
-import { Swiper, SwiperSlide } from 'swiper/react';
 
 // Import Swiper styles
 import 'swiper/swiper-bundle.min.css';
