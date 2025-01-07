@@ -18,28 +18,28 @@ class ServicesComp extends Component {
             <MdSell />
             </div>
             <h4>E-Commerce</h4>
-            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Platforms that buy and sell goods online</p>
           </div>
           <div>
             <div className="icon">
               <BsLaptop />
             </div>
             <h4>IT Consultant</h4>
-            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Providing business with expert advice on leveraging technology.</p>
           </div>
           <div>
             <div className="icon">
               <BsBrowserEdge />
             </div>
             <h4>Website Development</h4>
-            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Building and maintaining websites.</p>
           </div>
           <div>
             <div className="icon">
               <FaMobile />
             </div>
             <h4>Mobile Development</h4>
-            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Building and maintaing mobile applications.</p>
           </div>
         </div>
       </div>

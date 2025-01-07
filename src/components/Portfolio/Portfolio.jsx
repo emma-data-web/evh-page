@@ -21,7 +21,7 @@ class Portfolio extends Component {
       },
       {
         img: "/Hadassa.jpg",
-        title: "Haddassa",
+        title: "Oka Hadassa",
         text:
           "Director, Marketing Department"
       },
