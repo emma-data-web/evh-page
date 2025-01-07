@@ -1,7 +1,7 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import Logo from "./Logo";
 import Links from "./Links";
-import Quote from "./Quote";
+// import Quote from "./Quote";
 import Search from "./Search";
 import "./style.css";
 class Nav extends Component {
@@ -11,7 +11,7 @@ class Nav extends Component {
         <div className="container container__nav">
           <Logo />
           <Links />
-          <Quote />
+          {/* <Quote /> */}
           <Search />
         </div>
       </nav>

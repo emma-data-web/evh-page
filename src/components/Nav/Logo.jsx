@@ -6,6 +6,7 @@ class Logo extends Component {
     return (
       <div className="logo_container">
         <img src={CompanyLogo} alt="Logo" className="company_logo"/>
+        
       </div>
     );
   }

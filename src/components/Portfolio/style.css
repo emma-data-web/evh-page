@@ -17,6 +17,7 @@
 /* ================ MEDIA QUERIES (SMALL DEVICES) ============= */
 @media screen and (max-width: 600px) {
   .container__portfolio {
+    /* display two tags on the mobile view */
     grid-template-columns: 1fr;
   }
 }

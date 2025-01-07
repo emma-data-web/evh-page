@@ -14,7 +14,7 @@ class Portfolio extends Component {
       },
       {
         img:
-          "/Sampson.jpg",
+          "/Sampson.jpeg",
         title: "Okolie Sampson",
         text:
           "Director, Human Resources"
@@ -34,6 +34,13 @@ class Portfolio extends Component {
       },
       {
         img:
+          "/Praise.jpeg",
+        title: "Kalu Praise",
+        text:
+          "Director, Welfare Management"
+      },
+      {
+        img:
           "/Lawrence.jpg",
         title: "Lawrence Success",
         text:
@@ -43,19 +50,19 @@ class Portfolio extends Component {
   }
   render() {
     return (
-      <section className="container container__portfolio" id="portfolio">
-        {/* <div className="portfolio__header">
-          <h1>See Our Works Or Portfolio</h1>
-          <button className="btn btn-primary">More About</button>
-        </div> */}
+      <section className="container container__portfolio" id="team">
+        <div className="portfolio__header">
+          <h1>Meet the Team</h1>
+          {/* <button className="btn btn-primary">Team Members</button> */}
+        </div>
         {this.works.map((work, index) => {
           if (index == 1) {
             return (
               <>
-                <div className="portfolio__header">
+                {/* <div className="portfolio__header">
                   <h1>Meet the Team</h1>
                   <button className="btn btn-primary">Team Members</button>
-                </div>
+                </div> */}
                 <Work img={work.img} title={work.title} text={work.text} />
               </>
             );

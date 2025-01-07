@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import { BiBrain } from "react-icons/bi";
 import { Swiper, SwiperSlide } from 'swiper/react';
 
@@ -6,7 +6,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/swiper-bundle.min.css';
 
 // Import required modules
-import SwiperCore, { EffectFlip, Navigation, Pagination } from "swiper";
+import { Pagination } from "swiper";
 
 class Intro extends Component {
   render() {
@@ -15,7 +15,7 @@ class Intro extends Component {
         <div className="pos-rel">
           <div className="services__intro__image">
             <img
-              src="https://images.unsplash.com/photo-1567515004624-219c11d31f2e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
+              src="/people.jpg"
               alt=""
             />
           </div>
@@ -31,13 +31,13 @@ class Intro extends Component {
               <div className="icon">
                 <BiBrain />
               </div>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+              <p>EVHIS LIMITED</p>
             </SwiperSlide>
             <SwiperSlide>
               <div className="icon">
                 <BiBrain />
               </div>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+              <p>We connect possibilities one byte at a time.</p>
             </SwiperSlide>
           </Swiper>
         </div>
@@ -45,10 +45,7 @@ class Intro extends Component {
           <div className="services__intro__text">
             <h1>We are the solutions for IT problems</h1>
             <p className="text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Est ipsam
-              asperiores voluptatibus sequi officiis minus? Eligendi explicabo
-              sequi esse a unde ducimus omnis iure odit dolores, labore tenetur
-              totam inventore eveniet dolorem.
+              At Evihs Limited, we&apos;re passionate about harnessing the power of technology to transform the way businesses operate and people live.
             </p>
             <button className="btn btn-primary">More About</button>
           </div>

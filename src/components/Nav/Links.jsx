@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import { RiMenu3Line } from "react-icons/ri";
 class Links extends Component {
   constructor() {
@@ -7,9 +7,7 @@ class Links extends Component {
       "home",
       "about",
       "services",
-      "portfolio",
-      "testimony",
-      "news",
+      "team",
       "contact"
     ];
     this.state = {
@@ -41,6 +39,7 @@ class Links extends Component {
           {this.links.map((link, index) => {
             return (
               <a
+                key={index}
                 className={!index ? "active" : ""}
                 href={`#${link}`}
                 onClick={this.toggleVisibility}

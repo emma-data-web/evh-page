@@ -88,7 +88,7 @@
     right: 0;
     top: 0;
     bottom: 0;
-    background: var(--color-blue-primary);
+    background-color: rgb(21, 21, 21);
     gap: 0;
     padding-top: 3rem;
   }
@@ -98,13 +98,19 @@
     color: white;
   }
   .links a:hover {
-    background: var(--color-violet);
+    background-color: black;
+    font-weight: 600;
     color: white !important;
   }
   .links a.active {
-    color: var(--color-violet);
+    color: black;
+    font-weight: 800;
   }
 }
 /* ================ MEDIA QUERIES (SMALL DEVICES) ============= */
 @media screen and (max-width: 600px) {
+  .links a.active {
+    color: white;
+    font-weight: 800;
+  }
 }

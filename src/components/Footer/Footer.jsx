@@ -1,6 +1,5 @@
-import React, { Component } from "react";
+import  { Component } from "react";
 import { CgInstagram } from "react-icons/cg";
-import { AiFillTwitterSquare } from "react-icons/ai";
 import { AiFillFacebook } from "react-icons/ai";
 import "./style.css";
 class Footer extends Component {
@@ -8,26 +7,20 @@ class Footer extends Component {
     return (
       <footer id="contact" className="container footer__container">
         <div className="about">
-          <h3>LOGO</h3>
+          {/* <h3>LOGO</h3> */}
+          <img src="/logo.jpg" alt="" className="company_logo"/>
           <p className="text">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste saepe
-            voluptatum repellat placeat aperiam. Molestiae consectetur molestias
-            magni laudantium doloremque!
+            At Evhis Limited, We connect possiblities One byte at a time.
           </p>
           <ul className="footer__socials">
             <li>
-              <a href="#">
+              <a href="https://facebook.com/61557472964222" target="_blank">
                 <AiFillFacebook />
               </a>
             </li>
             <li>
-              <a href="#">
+              <a href="https://instagram.com/evhislimited" target="_blank">
                 <CgInstagram />
-              </a>
-            </li>
-            <li>
-              <a href="#">
-                <AiFillTwitterSquare />
               </a>
             </li>
           </ul>
@@ -37,17 +30,22 @@ class Footer extends Component {
           <ul>
             <li>
               <a href="#" className="text">
-                Cyber Security
+                E-Commerce
               </a>
             </li>
             <li>
               <a href="#" className="text">
-                IT COnsultant
+                IT Consultant
               </a>
             </li>
             <li>
               <a href="#" className="text">
-                Strategy & Research
+                Website Development
+              </a>
+            </li>
+            <li>
+              <a href="#" className="text">
+                Mobile Development
               </a>
             </li>
           </ul>
@@ -57,17 +55,17 @@ class Footer extends Component {
           <ul>
             <li>
               <address className="text">
-                Office: 232 California Road Imperial
+                Office: Red Roof Building, Umudike, Umuahia, Abia State, Nigeria.
               </address>
             </li>
             <li>
               <a href="tel:+212698584458" className="text">
-                Tel : +212698584458
+                Tel : +2349048827882
               </a>
             </li>
             <li>
-              <a href="mailto:lormail@gmail.com" className="text">
-                Email: lormail@gmail.com
+              <a href="mailto:evhislimited6@gmail.com" className="text">
+                Email: evhislimited6@gmail.com
               </a>
             </li>
           </ul>

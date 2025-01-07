@@ -1,5 +1,5 @@
 .banner__container {
-  background: var(--linear-bg);
+  background: black;
 }
 .banner__container .container {
   display: flex;
@@ -11,6 +11,16 @@
 .banner__container h1 {
   color: var(--color-white);
   line-height: 1.5;
+}
+
+.btn-get {
+  background-color: white;
+  color: black;
+}
+
+.btn-get:hover {
+  background-color: rgb(70, 70, 70);
+  color: white;
 }
 
 /* ================ MEDIA QUERIES (MEDIUM DEVICES) ============= */

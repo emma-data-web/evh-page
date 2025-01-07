@@ -47,12 +47,12 @@ a:hover {
   transition: var(--transition);
 }
 .btn-primary {
-  background: var(--color-blue-primary);
+  background: black;
   color: white;
 }
 .btn:hover {
-  border-color: var(--color-blue-primary);
-  color: var(--color-blue-primary);
+  border-color: black;
+  color: black;
   background: transparent;
 }
 .container {

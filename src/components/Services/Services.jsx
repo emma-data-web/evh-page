@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import Intro from "./Intro";
 import ServicesComp from "./Services__Comp";
 import "./style.css";

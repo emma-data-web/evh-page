@@ -1,12 +1,14 @@
 .about__container > .container {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* display: grid; */
+  /* grid-template-columns: 1fr 1fr; */
   gap: 7rem;
 }
 .about__container {
   position: relative;
 }
-.about__container::before {
+
+
+/* .about__container::before {
   content: "";
   display: block;
   position: absolute;
@@ -15,11 +17,11 @@
   transform: translateY(-50%);
   height: 120%;
   width: 40%;
-  background: var(--linear-bg);
+  /* background: var(--linear-bg); */
   z-index: -1;
   border-radius: var(--radius) 0 0 var(--radius);
   box-shadow: var(--box-shadow);
-}
+} */
 .about__buttons button {
   margin-right: 1.5rem;
 }
@@ -45,8 +47,8 @@
   fill: var(--color-blue-primary);
 }
 .about__progress {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* display: grid; */
+  /* grid-template-columns: 1fr 1fr; */
   align-items: center;
   gap: 1.4rem;
   background: white;
@@ -55,11 +57,31 @@
   width: min-content;
   position: absolute;
   top: 50%;
-  left: -10%;
+  /* left: -10%; */
   box-shadow: var(--box-shadow);
 }
 .about__progress h4 {
   width: max-content;
+}
+
+
+.logo_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.evhis_main {
+  font-size: 7rem;
+  font-weight: 900;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.logo_text {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
 }
 
 /* ================ MEDIA QUERIES (MEDIUM DEVICES) ============= */
@@ -70,6 +92,18 @@
   }
   .about__container::before {
     display: none;
+  }
+  .evhis_main {
+    font-size: 4rem;
+    font-weight: 900;
+    white-space: nowrap;
+    text-align: center;
+  }
+  
+  .logo_text {
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
   }
 }
 /* ================ MEDIA QUERIES (SMALL DEVICES) ============= */
@@ -86,6 +120,18 @@
     margin: 0;
   }
   .about__buttons a {
+    text-align: center;
+  }
+  .evhis_main {
+    font-size: 3rem;
+    font-weight: 900;
+    white-space: nowrap;
+    text-align: center;
+  }
+  
+  .logo_text {
+    font-size: 0.8rem;
+    font-weight: 600;
     text-align: center;
   }
 }
