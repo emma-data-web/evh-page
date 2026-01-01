@@ -20,7 +20,7 @@ class Portfolio extends Component {
           "Director, Human Resources"
       },
       {
-        img: "/Hadassa.jpg",
+        img: "/Hadassah.jpg",
         title: "Oka Hadassa",
         text:
           "Director, Marketing Department"
