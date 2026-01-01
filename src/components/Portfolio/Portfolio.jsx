@@ -15,7 +15,7 @@ class Portfolio extends Component {
       {
         img:
           "/Sampson.jpeg",
-        title: "Okolie Sampson",
+        title: "Okolie Samson",
         text:
           "Director, Human Resources"
       },
@@ -30,7 +30,7 @@ class Portfolio extends Component {
           "/Ijeoma.jpg",
         title: "Agu Ijeoma",
         text:
-          "Director, Public Affairs"
+          "Director, Public Relations"
       },
       {
         img:
@@ -44,7 +44,7 @@ class Portfolio extends Component {
           "/Lawrence.jpg",
         title: "Lawrence Success",
         text:
-          "Director, International Relations"
+          "Director, Operational and International Relations"
       }
     ];
   }
